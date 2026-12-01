@@ -4,6 +4,7 @@
     foreground = "#000000"
     background = "#fcfff0"
     font = IosevkaTermslab Nerd Font
+    follow = mouse
 
 [urgency_critical]
     background = "#750000"
