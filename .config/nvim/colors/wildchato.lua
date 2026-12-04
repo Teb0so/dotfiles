@@ -23,24 +23,23 @@ local c  = {
     blue        = "#004175",
     magenta     = "#870087",
     cyan        = "#008787",
-    white       = "#ffffff",
 }
 
 -- Basic UI
 set(0, "Normal", { fg = c.fg, bg = c.bg })
 set(0, "Whitespace", { fg = c.whitespc })
 set(0, "NonText", { fg = c.whitespc })
-set(0, "StatusLine", { fg = c.white, bg = c.dark_grey })
+set(0, "StatusLine", { fg = c.light_grey, bg = c.dark_grey })
 set(0, "StatusLineNc", { fg = c.fg, bg = c.light_grey })
 set(0, "NormalFloat", { fg = c.fg, bg = c.light_grey })
 set(0, "FloatBorder", { fg = c.dark_grey, bg = c.light_grey })
 set(0, "Pmenu", { fg = c.fg, bg = c.light_grey })
-set(0, "PmenuSel", { fg = c.white, bg = c.dark_grey })
+set(0, "PmenuSel", { fg = c.light_grey, bg = c.dark_grey })
 set(0, "PmenuSbar", { bg = c.light_grey })
 set(0, "PmenuThumb", { bg = c.dark_grey })
 set(0, "Cursor", { fg = c.bg, bg = c.orange })
-set(0, "CurSearch", { fg = c.white, bg = c.orange })
-set(0, "CursorLine", { fg = c.white, bg = c.dark_grey })
+set(0, "CurSearch", { fg = c.light_grey, bg = c.orange })
+set(0, "CursorLine", { fg = c.light_grey, bg = c.dark_grey })
 set(0, "CursorLineNr", { fg = c.orange, bold = true })
 set(0, "LineNrAbove", { fg = c.dark_grey })
 set(0, "LineNr", { fg = c.orange, bold = true })
@@ -53,7 +52,7 @@ set(0, "Error", { fg = c.red })
 
 -- Syntax
 set(0, "Comment", { fg = c.magenta })
-set(0, "Todo", { fg = c.white, bg = c.magenta })
+set(0, "Todo", { fg = c.light_grey, bg = c.magenta })
 set(0, "String", { fg = c.green })
 set(0, "Special", { fg = c.blue })
 set(0, "Keyword", { fg = c.orange, bold = true })

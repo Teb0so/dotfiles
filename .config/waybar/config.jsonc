@@ -1,8 +1,6 @@
  // -*- mode: jsonc -*-
  // 「」
 {
-    "spacing": 8,
-
     "modules-left": [
         "sway/workspaces",
         "sway/mode",
@@ -17,32 +15,16 @@
     ],
 
     "sway/workspaces": {
-        "disable-scroll": true,
-        "warp-on-scroll": false,
+        "disable-scroll": false,
+        "warp-on-scroll": true,
         "persistent-workspaces": {
-            "1": "一",
-            "2": "二",
-            "3": "三",
-            "4": "四",
-            "5": "五",
-            "6": "六",
-            "7": "七",
-            "8": "八",
-            "9": "九",
-            "10": "十"
+            "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
+            "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
         },
         "format": "{icon}",
         "format-icons": {
-            "1": "一",
-            "2": "二",
-            "3": "三",
-            "4": "四",
-            "5": "五",
-            "6": "六",
-            "7": "七",
-            "8": "八",
-            "9": "九",
-            "10": "十"
+            "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
+            "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
         }
     },
 
@@ -51,7 +33,7 @@
     },
 
     "sway/window": {
-        "format": "「{title}」"
+        "format": " {title}"
     },
 
     "tray": {
@@ -59,18 +41,18 @@
     },
 
     "clock": {
-        "format": "{:%Y-%m-%d %H:%M}",
+        "format": "「{:%Y-%m-%d %H:%M}」",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
     },
 
     "pulseaudio": {
-        "format": "VOL: {volume}%",
+        "format": "「VOL: {volume}%」",
         "on-click": "pavucontrol"
     },
 
     "battery": {
         "bat": "BAT0",
         "interval": 60,
-        "format": "BAT: {capacity}%"
+        "format": "「BAT: {capacity}%」"
     }
 }

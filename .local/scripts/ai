@@ -1,0 +1,9 @@
+#!/bin/sh
+
+SESSION="Ai"
+
+if ! tmux has-session -t "$SESSION" 2>/dev/null; then
+    tmux new-session -d -s "$SESSION"
+    tmux send-keys -t "$SESSION" "ollama run qwen2.5:7b" Enter
+fi
+    tmux attach -t "$SESSION"

@@ -147,6 +147,7 @@ input type:keyboard {
 
     # Set the workspace 6 to second monitor
     workspace 6 output HDMI-A-1
+    workspace 10 output HDMI-A-1
 
     bindsym $mod+period move workspace to output right
     bindsym $mod+comma move workspace to output left

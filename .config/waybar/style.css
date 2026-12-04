@@ -4,9 +4,8 @@
 
 window#waybar {
     background-color: #5f5f5f;
-    color: #ffffff;
+    color: #fcfff0;
 }
-
 
 button {
     border: none;
@@ -15,12 +14,12 @@ button {
 
 #workspaces button {
     background-color: transparent;
-    color: #ffffff;
+    color: #fcfff0;
 }
 
 #workspaces button.focused {
-    background-color: #c0c0c0;
-    color: #5f5f5f;
+    background-color: #fcfff0;
+    color: #000000;
 }
 
 #workspaces button.urgent {
