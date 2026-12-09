@@ -1,7 +1,6 @@
 #!/bin/sh
 
 fuzzel \
-    --cache /dev/null \
     --dpi-aware no \
     --border-radius 0 \
     --border-width 3 \

@@ -17,11 +17,16 @@ button {
     color: #fcfff0;
 }
 
-#workspaces button.focused {
-    background-color: #fcfff0;
-    color: #000000;
+#workspaces button.empty {
+    color: #9aa084;
 }
 
 #workspaces button.urgent {
     color: #eb4d4b;
 }
+
+#workspaces button.focused {
+    background-color: #fcfff0;
+    color: #000000;
+}
+

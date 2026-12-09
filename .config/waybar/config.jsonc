@@ -1,58 +1,77 @@
  // -*- mode: jsonc -*-
  // 「」
-{
-    "modules-left": [
-        "sway/workspaces",
-        "sway/mode",
-        "sway/window"
-    ],
+ {
+     "modules-left": [
+         "sway/workspaces",
+         "sway/mode",
+         "sway/window"
+     ],
 
-    "modules-right": [
-        "battery",
-        "pulseaudio",
-        "clock",
-        "tray"
-    ],
+     "modules-right": [
+         "custom/mpd",
+         "battery",
+         "cpu",
+         "memory",
+         "pulseaudio",
+         "clock",
+         "tray"
+     ],
 
-    "sway/workspaces": {
-        "disable-scroll": false,
-        "warp-on-scroll": true,
-        "persistent-workspaces": {
-            "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
-            "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
-        },
-        "format": "{icon}",
-        "format-icons": {
-            "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
-            "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
-        }
-    },
+     "sway/workspaces": {
+         "disable-scroll": false,
+         "warp-on-scroll": true,
+         "persistent-workspaces": {
+             "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
+             "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
+         },
+         "format": "{icon}",
+         "format-icons": {
+             "1": "一", "2": "二", "3": "三", "4": "四", "5": "五",
+             "6": "六", "7": "七", "8": "八", "9": "九", "10": "十"
+         }
+     },
 
-    "sway/mode": {
-        "format": "<span style=\"italic\">{}</span>"
-    },
+     "sway/mode": {
+         "format": "<span style=\"italic\">{}</span>"
+     },
 
-    "sway/window": {
-        "format": " {title}"
-    },
+     "sway/window": {
+         "format": " {title}"
+     },
 
-    "tray": {
-        "spacing": 4
-    },
+     "tray": {
+         "spacing": 4
+     },
 
-    "clock": {
-        "format": "「{:%Y-%m-%d %H:%M}」",
-        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
-    },
+     "cpu": {
+         "interval": 3,
+         "format": "「CPU: {usage}% | "
+     },
 
-    "pulseaudio": {
-        "format": "「VOL: {volume}%」",
-        "on-click": "pavucontrol"
-    },
+     "memory": {
+         "interval": 15,
+         "format": "RAM: {percentage}%」"
+     },
 
-    "battery": {
-        "bat": "BAT0",
-        "interval": 60,
-        "format": "「BAT: {capacity}%」"
-    }
-}
+     "clock": {
+         "format": "「{:%Y-%m-%d %H:%M}」",
+         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+     },
+
+     "pulseaudio": {
+         "format": "「VOL: {volume}%」",
+         "on-click": "pavucontrol-qt"
+     },
+
+     "battery": {
+         "bat": "BAT0",
+         "interval": 60,
+         "format": "「BAT: {capacity}%」"
+     },
+     "custom/mpd": {
+         "exec": "~/.local/scripts/sb_mpd.sh",
+         "on-click": "mpc toggle",
+         "on-click-right": "mpc stop",
+         "interval": 3,
+     }
+ }

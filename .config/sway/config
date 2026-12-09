@@ -12,7 +12,8 @@ set $flatpak_system /var/lib/flatpak/exports/share
 exec_always sh -c 'export XDG_DATA_DIRS="$HOME/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share"'
 
 exec_always restart_program waybar
-exec_always swaybg -m fill -i ~/Pictures/wals/luckystar.jpg & disown
+exec_always copyq
+exec_always wall last
 
 exec vesktop -m
 
@@ -30,6 +31,9 @@ set $menu menu
 set $browser firefox
 set $file_manager dolphin
 set $screen_lock swaylock -c 004175
+set $rand_wall wall
+set $clipb copyq toggle
+set $calc qalculate-qt
 
 include /etc/sway/config-vars.d/*
 
@@ -81,6 +85,14 @@ input type:keyboard {
     bindsym $mod+w exec $browser
 
     bindsym $mod+Alt+e exec $file_manager
+
+    bindsym $mod+Alt+v exec $clipb
+    for_window [app_id="copyq"] floating enable
+
+    bindsym $mod+Alt+c exec $calc
+    for_window [app_id="qalculate-qt"] floating enable
+
+    bindsym $mod+Shift+w exec $rand_wall
 
     bindsym $mod+KP_Multiply exec click_lock
 
@@ -224,7 +236,7 @@ bindsym $mod+r mode "resize"
     bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
     bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
     # Special key to take a screenshot with grim
-    bindsym Print exec grim
+    bindsym Print exec notify-send "Taking screenshot!" && grim
 #
 # Theme
 #
