@@ -1,5 +1,5 @@
 * {
-    font-family: IosevkaTermslab Nerd Font;
+    font-family: "IosevkaTermslab Nerd Font", "Noto Sans Mono CJK JP";
 }
 
 window#waybar {
@@ -8,6 +8,10 @@ window#waybar {
 }
 
 button {
+    padding: 0 5px;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
     border: none;
     border-radius: 0;
 }
@@ -29,4 +33,3 @@ button {
     background-color: #fcfff0;
     color: #000000;
 }
-

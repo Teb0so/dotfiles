@@ -76,6 +76,25 @@ fi
 
 # Aliases
 
+# Void linux xbps
+
+if command -v xbps-query > /dev/null; then
+    # Update
+    alias xup='sudo xbps-install -Su'
+
+    # install
+    alias xin='sudo xbps-install -S'
+
+    # remove
+    alias xrm='sudo xbps-remove -R'
+
+    # search
+    alias xser='xbps-query -Rs'
+
+    # remove orfans
+    alias xclean='sudo xbps-remove -Oo'
+fi
+
 # nvim = vi
 alias vi='nvim'
 
@@ -93,9 +112,6 @@ alias ll='ls -lha --color=tty'
 # Grep
 alias grep='grep --color=tty'
 
-# Open cli filemanager with ","
-alias ,='ranger'
-
 # Tmux
 alias ta='tmux attach-session'
 alias tx='tmux'
@@ -107,8 +123,10 @@ alias book='cd ~/Books && zathura ~/Books/"$(fzf)" && cd -'
 alias clipb='xclip -selection clipboard'
 
 # Apt
-alias inst='sudo apt install --no-install-recommends'
-alias remv='sudo apt autoremove'
+if command -v apt; then
+    alias inst='sudo apt install --no-install-recommends'
+    alias remv='sudo apt autoremove'
+fi
 
 # Open glow in notes directory
 # alias notes='cd $HOME/Notes && nvim ./ && cd -'

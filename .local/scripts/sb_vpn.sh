@@ -1,9 +1,9 @@
 #!/usr/bin/bash
 
-VPN_NAME="nl-free-79"
+VPN_NAME="skyrim-US-FL-78"
 
 if nmcli -t -f NAME connection show --active | grep -q "^$VPN_NAME$"; then
-    printf "「VPN - nl-free-79」"
+    printf "「VPN - up」"
 else
-    printf "「VPN - disconnected」"
+    printf "「VPN - down」"
 fi

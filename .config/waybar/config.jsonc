@@ -9,7 +9,9 @@
 
      "modules-right": [
          "custom/mpd",
+         "custom/vpn",
          "battery",
+         "network",
          "cpu",
          "memory",
          "pulseaudio",
@@ -43,6 +45,11 @@
          "spacing": 4
      },
 
+     "network": {
+         "format": "「NET: {ifname}」",
+         "format-disconnected": ""
+     },
+
      "cpu": {
          "interval": 3,
          "format": "「CPU: {usage}% | "
@@ -60,7 +67,7 @@
 
      "pulseaudio": {
          "format": "「VOL: {volume}%」",
-         "on-click": "pavucontrol-qt"
+         "on-click": "pavucontrol"
      },
 
      "battery": {
@@ -68,6 +75,12 @@
          "interval": 60,
          "format": "「BAT: {capacity}%」"
      },
+
+     "custom/vpn": {
+         "exec": "~/.local/scripts/sb_vpn.sh",
+         "interval": 3,
+     },
+
      "custom/mpd": {
          "exec": "~/.local/scripts/sb_mpd.sh",
          "on-click": "mpc toggle",
