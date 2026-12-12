@@ -1,0 +1,10 @@
+#!/bin/sh
+
+export XDG_CURRENT_DESKTOP=Sway
+export TERM=foot
+
+exec pipewire &
+exec mpd &
+exec dunst &
+
+exec dbus-run-session sway

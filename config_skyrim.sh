@@ -25,15 +25,21 @@ declare -a fonts=(
     "IosevkaTermSlab"
 )
 
+declare -a ssm=(
+    "xfce.session"
+    "sway.session"
+)
+
 declare -a dirs=(
     "home"
     "config"
     "local"
     "fonts"
+    "ssm"
 )
 
 declare -a setups=(
-    "packages-install"
-    "nvim-build"
-    "amd-gpu-config"
+    # "packages-install"
+    # "nvim-build"
+    # "amd-gpu-config"
 )
