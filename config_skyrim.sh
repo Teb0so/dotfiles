@@ -17,6 +17,7 @@ declare -a config=(
     "waybar"
     "dunst"
     "fuzzel"
+    "fastfetch"
     "rmpc"
     "mpd"
 )

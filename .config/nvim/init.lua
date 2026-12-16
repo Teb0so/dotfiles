@@ -12,6 +12,8 @@ require("plugins.tmux-navigation")
 require("plugins.completion")
 require("plugins.lsp")
 require("plugins.treesitter")
+require("plugins.image")
+require("plugins.greeter")
 
 -- Load other configs
 require("configs.markdown")

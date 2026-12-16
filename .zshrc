@@ -4,7 +4,9 @@
 # Fastfetch
 
 if [[ -o interactive ]]; then
-  fastfetch
+    if command -v fastfetch > /dev/null; then
+        fastfetch
+    fi
 fi
 
 # Enable colors and change prompt:
