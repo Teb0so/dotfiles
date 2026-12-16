@@ -13,8 +13,12 @@ declare -a config=(
     "foot"
     "zathura"
     "sway"
+    "xkb"
     "waybar"
     "dunst"
+    "fuzzel"
+    "rmpc"
+    "mpd"
 )
 
 declare -a local=(

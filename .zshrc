@@ -1,6 +1,12 @@
 # Luke's config for the Zoomer Shell
 # Edited by Teb0so
 
+# Fastfetch
+
+if [[ -o interactive ]]; then
+  fastfetch
+fi
+
 # Enable colors and change prompt:
 
 hostname=$(hostname)

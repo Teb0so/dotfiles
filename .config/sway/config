@@ -63,8 +63,8 @@ input 2:7:SynPS/2_Synaptics_TouchPad {
 # Read `man 5 sway-input` for more information about this section.
 
 input type:keyboard {
-    xkb_layout us
-    xkb_variant intl
+    xkb_layout us_custom
+    xkb_variant altgr-intl
     repeat_delay 300
 }
 

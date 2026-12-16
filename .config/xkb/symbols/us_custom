@@ -1,0 +1,16 @@
+partial alphanumeric_keys
+xkb_symbols "altgr-intl" {
+    include "us(altgr-intl)"
+
+    // q -> ã / Ã
+    key <AD01> {
+        type[Group1] = "FOUR_LEVEL",
+        [ q, Q, U00E3, U00C3 ]
+    };
+
+    // p -> õ / Õ
+    key <AD10> {
+        type[Group1] = "FOUR_LEVEL",
+            [ p, P, U00F5, U00D5 ]
+    };
+};
