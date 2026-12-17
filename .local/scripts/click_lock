@@ -1,5 +1,9 @@
 #!/bin/sh
 
+if ! pgrep -x ydotoold >/dev/null 2>&1; then
+    ydotoold &
+fi
+
 STATE=/tmp/clicklock.state
 
 if [ -f "$STATE" ]; then
