@@ -3,7 +3,7 @@
 VPN_NAME="skyrim-US-FL-78"
 
 if nmcli -t -f NAME connection show --active | grep -q "^$VPN_NAME$"; then
-    printf "「VPN - up」"
+    printf "「VPN - UP」"
 else
-    printf "「VPN - down」"
+    printf "「VPN - DOWN」"
 fi

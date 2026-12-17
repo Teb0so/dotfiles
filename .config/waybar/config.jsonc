@@ -67,6 +67,7 @@
 
      "pulseaudio": {
          "format": "「VOL: {volume}%」",
+         "format-muted": "「VOL: MUTE」",
          "on-click": "pavucontrol"
      },
 
@@ -78,6 +79,8 @@
 
      "custom/vpn": {
          "exec": "~/.local/scripts/sb_vpn.sh",
+         "on-click": "vpnup",
+         "on-click-right": "vpndown",
          "interval": 3,
      },
 
