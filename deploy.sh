@@ -1,14 +1,14 @@
-#!/bin/env bash
+#!/usr/bin/env bash
 
 set -e
 
 script_path=$(pwd)
-hostname=$(cat /etc/hostname)
+hostname=$(hostname)
 
 if command -v hostname > /dev/null; then
     hostname=$(hostname)
 else
-    hostname=$(cat /etc/hostname)
+    hostname=$(hostname)
 fi
 
 if [[ -e "$script_path"/config_"$hostname".sh ]]; then
